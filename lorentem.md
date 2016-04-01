@@ -9,3 +9,17 @@ En la [producción del sonido articulado](https://es.wikipedia.org/wiki/Modo_de_
 El aire pasa de los pulmones a los bronquios y después a la tráquea, en cuya parte superior se sitúa la laringe. En la [laringe](https://es.wikipedia.org/wiki/Laringe), se sitúan las cuerdas vocales, dos músculos flexibles que vibran con el paso del tiempo de la respiración. ***Si las cuerdas vocales se aproximan y vibran, se producen los sonidos sonoros***. Por el contrario, ***si las cuerdas vocales no vibran y dejan pasar el aire libremente, se producen los sonidos sordos.***
 
 Se conoce [articulación del sonido](https://es.wikipedia.org/wiki/Modo_de_fonación) a la colocación específica de los órganos de la boca (labios, lengua, paladar, velo del paladar, dientes, alvéolos, y paladar duro) en el momento de producirse el sonido. **Debido a la movilidad de dos de los órganos de la cavidad bucal, la lengua y los labios, es en ella donde se origina la mayor parte de los sonidos**.
+
+##**Fonética acústica**
+Sobre la base de la descripción de los diferentes órganos que intervienen en el proceso de fonación, se puede establecer una clasificación de los sonidos, como:
+
+- **Sonido vocálico/no vocálico**, *si el aire no encuentra obstáculos en su salida*.
+- **Sonido consonántico/no consonántico**, *si el aire encuentra obstáculos en su salida*.
+- **Sonido sonoro**, *si las cuerdas vocales vibran*.
+- **Sonido sordo**, *si las cuerdas vocales no vibran*.
+- **Sonido nasal**, *si el aire sale a través del conducto nasal.*
+- **Sonido oral**, *si el aire sale por la cavidad bucal.*
+- **Sonido compacto/difuso.**
+- **Sonido interrupto/continuo.**
+- **Sonido grave/agudo.**
+
