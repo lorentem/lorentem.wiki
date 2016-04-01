@@ -3,6 +3,8 @@ Se conoce como **fonética** a la **ciencia lingüística que se ocupa del estud
 
 La fonética utiliza un conjunto de símbolos que son llamados [alfabetos fonéticos](https://es.wikipedia.org/wiki/Alfabeto_Fonético_Internacional) para representar los sonidos con exactitud científica, y que algunas veces coinciden con el alfabeto usual. Los sonidos se denominan alófonos y se representan entre [].
 
+![Alofonos](http://i67.tinypic.com/2a9y908.png)
+
 ##**Fonética articulatoria**
 En la [producción del sonido articulado](https://es.wikipedia.org/wiki/Modo_de_fonación) intervienen tres clases de órganos: **los órganos de la respiración** (pulmones, bronquios, tráqueas), **los órganos de la fonación** (parte superior de la tráquea), y **órganos de articulación.**
 
