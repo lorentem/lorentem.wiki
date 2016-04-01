@@ -23,3 +23,10 @@ Sobre la base de la descripción de los diferentes órganos que intervienen en e
 - **Sonido interrupto/continuo.**
 - **Sonido grave/agudo.**
 
+##**Fonética auditiva**
+La [fonética auditiva](https://es.wikipedia.org/wiki/Fonética) se relaciona con la percepción del sonido a través del habla.
+
+##**Fonética y fonología**
+En primer lugar, **la fonética y fonología son dos ciencias que se ocupan del estudio de los sonidos**.
+
+Como tal, la [fonética](https://es.wikipedia.org/wiki/Fonética) se encarga de ***estudiar los sonidos que pronuncian la voz humana***, específicamente su formación, características y singularidades. Por otra parte, la [fonología](https://es.wikipedia.org/wiki/Fonolog%C3%ADa) es la ciencia lingüística que ***estudia los fonemas, es decir, la representación mental que todos tenemos de los sonidos***.
